@@ -1,5 +1,7 @@
 'use client';
 
+import LoyaltySection from './LoyaltySection';
+
 interface PersonalityResult {
   name: string;
   percentage: number;
@@ -71,6 +73,10 @@ export default function Results({
             </div>
           </div>
         ))}
+      </div>
+
+      <div className="mb-8">
+        <LoyaltySection personalityName={topPersonality.name} />
       </div>
 
       <button

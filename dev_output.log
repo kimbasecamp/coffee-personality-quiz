@@ -27,3 +27,4 @@ https://nextjs.org/telemetry
  GET / 200 in 88ms (next.js: 66ms, application-code: 22ms)
  GET / 200 in 90ms (next.js: 4ms, application-code: 86ms)
  GET / 200 in 87ms (next.js: 13ms, application-code: 74ms)
+✓ Compiled in 184ms
