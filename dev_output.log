@@ -1,0 +1,29 @@
+
+> quiz-project@0.1.0 dev
+> next dev
+
+▲ Next.js 16.2.3 (Turbopack)
+- Local:         http://localhost:3000
+- Network:       http://10.135.187.242:3000
+✓ Ready in 1254ms
+Attention: Next.js now collects completely anonymous telemetry regarding usage.
+This information is used to shape Next.js' roadmap and prioritize features.
+You can learn more, including how to opt-out if you'd not like to participate in this anonymous program, by visiting the following URL:
+https://nextjs.org/telemetry
+
+
+○ Compiling / ...
+ GET / 200 in 5.6s (next.js: 5.1s, application-code: 492ms)
+✓ Compiled in 130ms
+ GET / 200 in 668ms (next.js: 357ms, application-code: 311ms)
+ GET / 200 in 185ms (next.js: 25ms, application-code: 160ms)
+✓ Compiled in 78ms
+ GET / 200 in 573ms (next.js: 335ms, application-code: 238ms)
+ GET / 200 in 141ms (next.js: 22ms, application-code: 120ms)
+✓ Compiled in 251ms
+✓ Compiled in 98ms
+ GET / 200 in 317ms (next.js: 250ms, application-code: 68ms)
+✓ Compiled in 58ms
+ GET / 200 in 88ms (next.js: 66ms, application-code: 22ms)
+ GET / 200 in 90ms (next.js: 4ms, application-code: 86ms)
+ GET / 200 in 87ms (next.js: 13ms, application-code: 74ms)
